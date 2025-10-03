@@ -63,16 +63,16 @@ I'm a passionate **Machine Learning Engineer** and **Software Developer** with h
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=dharyatra&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharyatra&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CDharyatra&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CDharyatra&layout=compact&langs_count=8&theme=tokyonight"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dharyatra&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CDharyatra&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dharyatra&theme=tokyo-night" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CDharyatra&theme=tokyo-night" alt="GitHub Activity Graph" />
 </div>
 
 ---
@@ -126,12 +126,12 @@ I'm a passionate **Machine Learning Engineer** and **Software Developer** with h
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=dharyatra&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=CDharyatra&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </div>
 
 <div align="center">
   
-**⭐ From [dharyatra](https://github.com/dharyatra) with ❤️**
+**⭐ From [CDharyatra](https://github.com/CDharyatra) with ❤️**
 
 *"Code is like humor. When you have to explain it, it's bad." – Cory House*
 
