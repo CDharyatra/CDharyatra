@@ -17,7 +17,7 @@
 
 ## 🚀 About Me
 
-> **B.Tech Computer Science Student** at **BML Munjal University** | **Graduating September 2024**
+> **B.Tech Computer Science Student** at **BML Munjal University** | **Graduated September 2024**
 
 I'm a passionate **Machine Learning Engineer** and **Software Developer** with hands-on experience in building scalable solutions, from command-line interfaces to full-stack applications. Currently working remotely at **NexGen AI Solutions** and have contributed to innovative projects at **Vsure Consultancy Services** and **Benctit Technologies**.
 
